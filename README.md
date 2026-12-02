@@ -10,6 +10,8 @@ ITCS 3156 course project (solo). Classifies six activities (walking, walking ups
 Not included. Download "Human Activity Recognition Using Smartphones" from the UCI Machine Learning Repository:
 https://archive.ics.uci.edu/dataset/240/humanactivityrecognitionusingsmartphones
 
+Direct zip: https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip
+
 Unzip so the folder `UCI HAR Dataset/` sits next to the notebook (or set the `HAR_DIR` environment variable to its parent folder).
 
 ## Run
